@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-11-29",
   "models": [
     {
       "id": "gpt-6.2-astra-pro",
@@ -571,9 +571,9 @@
       "type": "text",
       "billing_unit": "1m_tokens",
       "context_window": 1048576,
-      "cost_per_1m_input_tokens": 0.9,
+      "cost_per_1m_input_tokens": 0.89,
       "cost_per_1m_cached_input_tokens": 0.2,
-      "cost_per_1m_output_tokens": 1.5,
+      "cost_per_1m_output_tokens": 1.5069,
       "tags": [
         "reasoning",
         "coding",
@@ -1483,9 +1483,9 @@
       "type": "text",
       "billing_unit": "1m_tokens",
       "context_window": 163840,
-      "cost_per_1m_input_tokens": 0.571,
+      "cost_per_1m_input_tokens": 0.5,
       "cost_per_1m_cached_input_tokens": 0.14,
-      "cost_per_1m_output_tokens": 2.286,
+      "cost_per_1m_output_tokens": 2.18,
       "tags": [
         "reasoning",
         "coding",
