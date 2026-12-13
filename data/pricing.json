@@ -1,7 +1,47 @@
 {
   "schema_version": "2.1",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-13",
   "models": [
+    {
+      "id": "gpt-6.3-astra",
+      "openrouter_id": "openai/gpt-6.3-astra",
+      "provider": "OpenAI",
+      "source_type": "direct",
+      "type": "text",
+      "billing_unit": "1m_tokens",
+      "context_window": 1050000,
+      "cost_per_1m_input_tokens": 8.0,
+      "cost_per_1m_output_tokens": 40.0,
+      "tags": [
+        "vision",
+        "multimodal",
+        "long-context",
+        "premium",
+        "reasoning",
+        "coding"
+      ],
+      "description": "GPT-6.3 Astra (auto-discovered via weekly sync).",
+      "cost_per_1m_cached_input_tokens": 0.4,
+      "batch_discount": 0.5
+    },
+    {
+      "id": "gemini-nano-banana-3",
+      "openrouter_id": "google/gemini-nano-banana-3",
+      "provider": "Google",
+      "source_type": "direct",
+      "type": "text",
+      "billing_unit": "1m_tokens",
+      "context_window": 131072,
+      "cost_per_1m_input_tokens": 1.5,
+      "cost_per_1m_output_tokens": 7.5,
+      "tags": [
+        "vision",
+        "multimodal",
+        "fast",
+        "general"
+      ],
+      "description": "Nano Banana 3 (auto-discovered via weekly sync)."
+    },
     {
       "id": "qwen4-35b-a3b",
       "openrouter_id": "qwen/qwen4-35b-a3b",
@@ -10,8 +50,8 @@
       "type": "text",
       "billing_unit": "1m_tokens",
       "context_window": 1048576,
-      "cost_per_1m_input_tokens": 0.06,
-      "cost_per_1m_output_tokens": 0.36,
+      "cost_per_1m_input_tokens": 0.024,
+      "cost_per_1m_output_tokens": 0.144,
       "tags": [
         "vision",
         "multimodal",
@@ -21,7 +61,7 @@
         "general"
       ],
       "description": "Qwen4 35B A3B (auto-discovered via weekly sync).",
-      "cost_per_1m_cached_input_tokens": 0.003
+      "cost_per_1m_cached_input_tokens": 0.0012
     },
     {
       "id": "minimax-m4",
@@ -735,9 +775,9 @@
       "type": "text",
       "billing_unit": "1m_tokens",
       "context_window": 1048576,
-      "cost_per_1m_input_tokens": 0.02,
-      "cost_per_1m_cached_input_tokens": 0.001,
-      "cost_per_1m_output_tokens": 0.2,
+      "cost_per_1m_input_tokens": 0.15,
+      "cost_per_1m_cached_input_tokens": 0.003,
+      "cost_per_1m_output_tokens": 0.6,
       "batch_discount": 0.5,
       "tags": [
         "fast",
