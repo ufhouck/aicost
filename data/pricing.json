@@ -1,7 +1,70 @@
 {
   "schema_version": "2.1",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-20",
   "models": [
+    {
+      "id": "gemini-helium",
+      "openrouter_id": "google/gemini-helium",
+      "provider": "Google",
+      "source_type": "direct",
+      "type": "text",
+      "billing_unit": "1m_tokens",
+      "context_window": 1048576,
+      "cost_per_1m_input_tokens": 1.5,
+      "cost_per_1m_output_tokens": 7.5,
+      "tags": [
+        "vision",
+        "multimodal",
+        "long-context",
+        "fast",
+        "general"
+      ],
+      "description": "Gemini Helium (auto-discovered via weekly sync).",
+      "cost_per_1m_cached_input_tokens": 0.075,
+      "batch_discount": 0.5
+    },
+    {
+      "id": "mistral-5-flash",
+      "openrouter_id": "mistralai/mistral-5-flash",
+      "provider": "Mistral",
+      "source_type": "direct",
+      "type": "text",
+      "billing_unit": "1m_tokens",
+      "context_window": 1048576,
+      "cost_per_1m_input_tokens": 0.084,
+      "cost_per_1m_output_tokens": 0.24,
+      "tags": [
+        "vision",
+        "multimodal",
+        "long-context",
+        "cheap",
+        "fast",
+        "general"
+      ],
+      "description": "Mistral 5 Flash (auto-discovered via weekly sync).",
+      "cost_per_1m_cached_input_tokens": 0.01
+    },
+    {
+      "id": "mistral-5-nano",
+      "openrouter_id": "mistralai/mistral-5-nano",
+      "provider": "Mistral",
+      "source_type": "direct",
+      "type": "text",
+      "billing_unit": "1m_tokens",
+      "context_window": 1048576,
+      "cost_per_1m_input_tokens": 0.042,
+      "cost_per_1m_output_tokens": 0.12,
+      "tags": [
+        "vision",
+        "multimodal",
+        "long-context",
+        "cheap",
+        "fast",
+        "general"
+      ],
+      "description": "Mistral 5 Nano (auto-discovered via weekly sync).",
+      "cost_per_1m_cached_input_tokens": 0.005
+    },
     {
       "id": "gpt-6.3-astra",
       "openrouter_id": "openai/gpt-6.3-astra",
@@ -50,8 +113,8 @@
       "type": "text",
       "billing_unit": "1m_tokens",
       "context_window": 1048576,
-      "cost_per_1m_input_tokens": 0.024,
-      "cost_per_1m_output_tokens": 0.144,
+      "cost_per_1m_input_tokens": 0.02,
+      "cost_per_1m_output_tokens": 0.15,
       "tags": [
         "vision",
         "multimodal",
@@ -92,14 +155,14 @@
       "type": "text",
       "billing_unit": "1m_tokens",
       "context_window": 1048576,
-      "cost_per_1m_input_tokens": 1.0,
-      "cost_per_1m_output_tokens": 3.0,
+      "cost_per_1m_input_tokens": 0.78,
+      "cost_per_1m_output_tokens": 2.34,
       "tags": [
         "long-context",
         "general"
       ],
       "description": "Amazon Ergo (auto-discovered via weekly sync).",
-      "cost_per_1m_cached_input_tokens": 0.03
+      "cost_per_1m_cached_input_tokens": 0.0257
     },
     {
       "id": "claude-mythos-5.2",
@@ -749,9 +812,9 @@
       "type": "text",
       "billing_unit": "1m_tokens",
       "context_window": 1048576,
-      "cost_per_1m_input_tokens": 0.89,
+      "cost_per_1m_input_tokens": 0.8812,
       "cost_per_1m_cached_input_tokens": 0.2,
-      "cost_per_1m_output_tokens": 1.5069,
+      "cost_per_1m_output_tokens": 1.5082,
       "tags": [
         "reasoning",
         "coding",
@@ -775,9 +838,9 @@
       "type": "text",
       "billing_unit": "1m_tokens",
       "context_window": 1048576,
-      "cost_per_1m_input_tokens": 0.15,
-      "cost_per_1m_cached_input_tokens": 0.003,
-      "cost_per_1m_output_tokens": 0.6,
+      "cost_per_1m_input_tokens": 0.098,
+      "cost_per_1m_cached_input_tokens": 0.0029,
+      "cost_per_1m_output_tokens": 0.294,
       "batch_discount": 0.5,
       "tags": [
         "fast",
@@ -941,7 +1004,7 @@
       "type": "text",
       "billing_unit": "1m_tokens",
       "context_window": 1048576,
-      "cost_per_1m_input_tokens": 0.253,
+      "cost_per_1m_input_tokens": 0.207,
       "cost_per_1m_output_tokens": 8.1,
       "tags": [
         "reasoning",
@@ -950,7 +1013,7 @@
         "long-context"
       ],
       "description": "Moonshot's long-horizon agentic model (1M context) with ultra-low $0.253/1M input cost.",
-      "cost_per_1m_cached_input_tokens": 0.18
+      "cost_per_1m_cached_input_tokens": 0.155
     },
     {
       "id": "minimax-m3.1-flash",
@@ -1683,9 +1746,9 @@
       "type": "text",
       "billing_unit": "1m_tokens",
       "context_window": 163840,
-      "cost_per_1m_input_tokens": 0.32,
+      "cost_per_1m_input_tokens": 0.2574,
       "cost_per_1m_cached_input_tokens": 0.014,
-      "cost_per_1m_output_tokens": 0.89,
+      "cost_per_1m_output_tokens": 1.0287,
       "tags": [
         "general",
         "coding",
